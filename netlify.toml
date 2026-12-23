@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/altitude-campus/*"
+  to = "/:splat"
+  status = 200
