@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Altitude Campus</title>
+  <rect width="48" height="48" rx="12" fill="#142b50"/>
+  <rect x="9" y="26" width="8" height="14" rx="2" fill="#91b9ff"/>
+  <rect x="20" y="18" width="8" height="22" rx="2" fill="#5c97f5"/>
+  <rect x="31" y="11" width="8" height="29" rx="2" fill="#fff"/>
+  <path d="m35 3 4 4-4 4-4-4z" fill="#ff805a"/>
+</svg>
