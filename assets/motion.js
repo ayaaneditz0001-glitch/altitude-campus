@@ -13,6 +13,14 @@
       panel.querySelectorAll('.module-card').forEach(card => {
         card.hidden = tab.dataset.filter !== 'all' && card.dataset.category !== tab.dataset.filter;
       });
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        [...panel.querySelectorAll('.module-card:not([hidden])')].forEach((card, index) => {
+          if (card.animate) card.animate([
+            { opacity: 0, transform: 'translateY(10px)' },
+            { opacity: 1, transform: 'translateY(0)' }
+          ], { duration: 280, delay: Math.min(index, 4) * 35, easing: 'ease-out', fill: 'backwards' });
+        });
+      }
       if (focus) tab.focus();
     };
     tabs.forEach((tab, index) => {
@@ -27,15 +35,6 @@
       });
     });
   }
-  const menus = [...document.querySelectorAll('.nav-dropdown, .mobile-nav')];
-  document.addEventListener('click', event => {
-    menus.forEach(menu => { if (!menu.contains(event.target)) menu.open = false; });
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') menus.forEach(menu => {
-      if (menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
-    });
-  });
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const items = [...document.querySelectorAll('.section-title, .module-card, .role-card, .showcase > *, .enquiry-grid')];
     const observer = new IntersectionObserver(entries => {
