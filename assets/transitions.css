@@ -1,32 +1,32 @@
 @view-transition { navigation: auto; }
 
 .site-header { view-transition-name: campus-header; }
-::view-transition-group(root) { animation-duration: .32s; }
-::view-transition-old(root) { animation: page-out .2s ease both; }
-::view-transition-new(root) { animation: page-in .32s cubic-bezier(.22,1,.36,1) both; }
+::view-transition-group(root) { animation-duration: .34s; }
+::view-transition-old(root) { animation: page-out .18s ease both; }
+::view-transition-new(root) { animation: page-in .34s cubic-bezier(.22,1,.36,1) both; }
 ::view-transition-group(campus-header) { animation-duration: .22s; }
 ::view-transition-old(campus-header), ::view-transition-new(campus-header) { animation: none; mix-blend-mode: normal; }
 ::view-transition-old(campus-header) { opacity: 0; }
 
-@keyframes page-out { to { opacity: 0; } }
-@keyframes page-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-@keyframes panel-open { from { opacity: 0; transform: translateY(-8px) scale(.98); } to { opacity: 1; transform: none; } }
-@keyframes item-open { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@keyframes page-out { to { opacity: 0; transform: translateY(-4px); } }
+@keyframes page-in { from { opacity: 0; transform: translateY(10px) scale(.995); } to { opacity: 1; transform: none; } }
+@keyframes panel-open { from { opacity: 0; transform: translateY(-8px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes item-open { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
 .nav-dropdown[open] .dropdown-panel, .mobile-nav[open] nav {
   transform-origin: top right;
-  animation: panel-open .25s cubic-bezier(.22,1,.36,1) both;
+  animation: panel-open .26s cubic-bezier(.22,1,.36,1) both;
 }
 .nav-dropdown[open] .dropdown-panel a, .mobile-nav[open] nav a {
-  animation: item-open .23s cubic-bezier(.22,1,.36,1) both;
+  animation: item-open .24s cubic-bezier(.22,1,.36,1) both;
 }
 .dropdown-panel a:nth-of-type(2), .mobile-nav nav a:nth-child(2) { animation-delay: 35ms !important; }
 .dropdown-panel a:nth-of-type(3), .mobile-nav nav a:nth-child(3) { animation-delay: 70ms !important; }
 .mobile-nav nav a:nth-child(4) { animation-delay: 105ms; }
 .mobile-nav nav a:nth-child(5) { animation-delay: 140ms; }
 .mobile-nav nav a:nth-child(6) { animation-delay: 175ms; }
-.nav-dropdown summary, .mobile-nav summary { transition: color .2s, background .2s; }
+.nav-dropdown summary, .mobile-nav summary { transition: color .2s ease, background .2s ease, transform .2s ease; }
 .mobile-nav[open] summary { background: #e7f0ff; }
-.page-cover { position: fixed; inset: 0; z-index: 1000; background: #f5f9ff; pointer-events: none; opacity: 0; transition: opacity .18s ease; }
+.page-cover { position: fixed; inset: 0; z-index: 1000; background: linear-gradient(120deg,#f5f9ff,#e8f2ff); pointer-events: none; opacity: 0; transition: opacity .18s ease; }
 .page-cover.is-active { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
