@@ -311,6 +311,12 @@
     try { stored = localStorage.getItem('ac-season'); } catch {}
     let season = (stored && SEASONS[stored]) ? stored : (reduced.matches ? 'off' : detectSeason());
 
+    const iceBackdrop = document.createElement('div');
+    iceBackdrop.className = 'ice-backdrop';
+    iceBackdrop.setAttribute('aria-hidden', 'true');
+    iceBackdrop.innerHTML = '<span class="ice-shard s1"></span><span class="ice-shard s2"></span><span class="ice-shard s3"></span><span class="ice-shard s4"></span>';
+    document.body.prepend(iceBackdrop);
+
     const canvas = document.createElement('canvas');
     canvas.className = 'seasonal-canvas';
     canvas.setAttribute('aria-hidden', 'true');

@@ -114,7 +114,36 @@ body.gallery-open{overflow:hidden}
 @keyframes gallery-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes gallery-out{to{opacity:0;transform:translateY(8px) scale(.98)}}
 
-/* Seasonal effects canvas & toggle */
+/* Seasonal effects canvas, always-animating ice backdrop & toggle */
+.ice-backdrop{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden;opacity:1;transition:opacity .6s ease;background:linear-gradient(125deg,#f6fbff 0%,#e6f2ff 30%,#f2f9ff 58%,#dceeff 82%,#f4faff 100%);background-size:300% 300%;animation:ice-gradient 18s ease-in-out infinite alternate}
+.ice-backdrop::before,.ice-backdrop::after{content:'';position:absolute;inset:-25%;pointer-events:none}
+.ice-backdrop::before{background:
+  radial-gradient(ellipse 46% 32% at 22% 28%,rgba(120,196,255,.32),transparent 70%),
+  radial-gradient(ellipse 42% 36% at 78% 22%,rgba(165,222,255,.36),transparent 70%),
+  radial-gradient(ellipse 50% 34% at 62% 76%,rgba(104,176,255,.24),transparent 70%);
+  animation:ice-aurora 16s ease-in-out infinite alternate}
+.ice-backdrop::after{background-image:
+  repeating-linear-gradient(120deg,rgba(255,255,255,0) 0px,rgba(255,255,255,0) 90px,rgba(255,255,255,.55) 140px,rgba(255,255,255,0) 190px),
+  repeating-linear-gradient(60deg,rgba(140,205,255,0) 0px,rgba(140,205,255,0) 110px,rgba(140,205,255,.16) 150px,rgba(140,205,255,0) 200px);
+  animation:ice-shimmer 14s linear infinite;opacity:.75}
+.ice-shard{position:absolute;border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.65),rgba(173,218,255,.16));border:1px solid rgba(255,255,255,.72);box-shadow:0 8px 32px rgba(96,165,250,.12),inset 0 0 18px rgba(255,255,255,.5);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);animation:ice-drift 20s ease-in-out infinite alternate}
+.ice-shard.s1{width:170px;height:170px;top:14%;left:6%;transform:rotate(24deg);animation-duration:19s}
+.ice-shard.s2{width:120px;height:120px;top:52%;right:8%;transform:rotate(-18deg);animation-duration:23s;animation-delay:-5s}
+.ice-shard.s3{width:95px;height:95px;bottom:14%;left:26%;transform:rotate(42deg);animation-duration:17s;animation-delay:-9s}
+.ice-shard.s4{width:145px;height:145px;top:68%;left:62%;transform:rotate(12deg);animation-duration:25s;animation-delay:-3s}
+@keyframes ice-gradient{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+@keyframes ice-aurora{0%{transform:translate(-3%,-2%) scale(1)}50%{transform:translate(4%,3%) scale(1.06)}100%{transform:translate(-2%,5%) scale(1.02)}}
+@keyframes ice-shimmer{0%{transform:translate(-6%,-6%)}100%{transform:translate(6%,6%)}}
+@keyframes ice-drift{0%{transform:translateY(0) rotate(22deg) scale(1)}100%{transform:translateY(-28px) rotate(36deg) scale(1.06)}}
+
+/* Let the animated ice breathe softly behind sections */
+body{background:transparent}
+.hero{background:linear-gradient(115deg,rgba(255,255,255,.72) 0%,rgba(242,248,255,.56) 48%,rgba(216,236,255,.52) 100%)}
+.quick-strip{background:rgba(255,255,255,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.role-section{background:rgba(232,243,255,.64);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.enquiry{background:linear-gradient(120deg,rgba(226,241,255,.7),rgba(247,251,255,.78))}
+.site-footer{background:rgba(242,247,253,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+
 .seasonal-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
 .season-toggle{position:fixed;left:20px;bottom:22px;z-index:90;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid #d3e2f5;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--navy);font:650 12px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 8px 22px #1737601a;cursor:pointer;transition:transform .22s cubic-bezier(.22,1,.36,1),box-shadow .22s ease,border-color .22s ease}
 .season-toggle:hover{transform:translateY(-2px);border-color:#9dc2f4;box-shadow:0 12px 26px #17376024}
@@ -127,6 +156,9 @@ body.gallery-open{overflow:hidden}
   .back-to-top{right:16px;bottom:16px;width:42px;height:42px}
   .back-to-top svg.ring{width:42px;height:42px}
   .season-toggle{left:14px;bottom:16px;padding:6px 10px;font-size:11px}
+  .ice-shard.s1{width:110px;height:110px}
+  .ice-shard.s2,.ice-shard.s4{width:80px;height:80px}
+  .ice-shard.s3{width:65px;height:65px}
 }
 @media(prefers-reduced-motion:reduce){
   .hero::before,.hero::after,.hero .kicker span,.pagehead::after,.hero h1 em:after,.dash-content.is-switching,.module:target{animation:none!important;transform:none}
@@ -135,4 +167,5 @@ body.gallery-open{overflow:hidden}
   .gallery-dialog[open],.gallery-dialog.is-closing{animation:none}
   .button.primary::after,.header-action::after{display:none}
   .seasonal-canvas{display:none}
+  .ice-backdrop,.ice-backdrop::before,.ice-backdrop::after,.ice-shard{animation:none!important}
 }
