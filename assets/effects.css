@@ -114,9 +114,19 @@ body.gallery-open{overflow:hidden}
 @keyframes gallery-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes gallery-out{to{opacity:0;transform:translateY(8px) scale(.98)}}
 
+/* Seasonal effects canvas & toggle */
+.seasonal-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+.season-toggle{position:fixed;left:20px;bottom:22px;z-index:90;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid #d3e2f5;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--navy);font:650 12px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 8px 22px #1737601a;cursor:pointer;transition:transform .22s cubic-bezier(.22,1,.36,1),box-shadow .22s ease,border-color .22s ease}
+.season-toggle:hover{transform:translateY(-2px);border-color:#9dc2f4;box-shadow:0 12px 26px #17376024}
+.season-toggle:active{transform:scale(.96)}
+.season-toggle .season-dot{width:8px;height:8px;border-radius:50%;background:var(--season-accent,#6aa8ff);box-shadow:0 0 8px var(--season-accent,#6aa8ff)}
+.season-toggle[data-season="off"] .season-dot{background:#94a3b8;box-shadow:none}
+.season-toast-hint{font-size:11px;color:var(--muted);font-weight:500}
+
 @media(max-width:700px){
   .back-to-top{right:16px;bottom:16px;width:42px;height:42px}
   .back-to-top svg.ring{width:42px;height:42px}
+  .season-toggle{left:14px;bottom:16px;padding:6px 10px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){
   .hero::before,.hero::after,.hero .kicker span,.pagehead::after,.hero h1 em:after,.dash-content.is-switching,.module:target{animation:none!important;transform:none}
@@ -124,4 +134,5 @@ body.gallery-open{overflow:hidden}
   .visual .dash{transform:rotate(-1deg)!important;transition:none}.click-ripple{display:none}
   .gallery-dialog[open],.gallery-dialog.is-closing{animation:none}
   .button.primary::after,.header-action::after{display:none}
+  .seasonal-canvas{display:none}
 }
