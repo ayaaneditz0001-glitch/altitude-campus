@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayaaneditz0001-glitch.github.io/altitude-campus/sitemap.xml
