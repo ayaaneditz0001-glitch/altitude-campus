@@ -248,7 +248,7 @@
 
   /* Cursor-tracking spotlight on cards */
   if (!reduced.matches) {
-    document.querySelectorAll('.module-card, .role-card, .module, .role-band .role').forEach(card => {
+    document.querySelectorAll('.module-card, .role-card, .module, .role-band .role, .service-card').forEach(card => {
       card.addEventListener('pointermove', event => {
         if (event.pointerType !== 'mouse') return;
         const rect = card.getBoundingClientRect();
@@ -268,7 +268,7 @@
         }
       });
     }, { threshold: 0.06 });
-    document.querySelectorAll('.module, .role-band .role, .shot, .quick-grid > div, .footer-grid > div').forEach((item, index) => {
+    document.querySelectorAll('.module, .role-band .role, .shot, .quick-grid > div, .footer-grid > div, .service-card, .erp-pillar').forEach((item, index) => {
       item.classList.add('effect-pending');
       item.style.transitionDelay = `${(index % 4) * 50}ms`;
       observer.observe(item);
