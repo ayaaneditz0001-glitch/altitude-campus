@@ -485,24 +485,6 @@ body.gallery-open{overflow:hidden}
 @keyframes gallery-in{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes gallery-out{to{opacity:0;transform:translateY(6px) scale(.98)}}
 
-/* Minimal seasonal toggle */
-.seasonal-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;opacity:.85}
-.season-toggle{
-  position:fixed;left:20px;bottom:22px;z-index:90;
-  display:inline-flex;align-items:center;gap:7px;
-  padding:7px 12px;border-radius:999px;
-  border:1px solid var(--line);
-  background:rgba(255,255,255,.92);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  color:#0f172a;font:600 12px/1 'Inter',sans-serif;
-  box-shadow:var(--shadow-sm);cursor:pointer;
-  transition:transform .2s var(--ease-out),box-shadow .2s ease,border-color .2s ease;
-}
-.season-toggle:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:rgba(15,23,42,.2)}
-.season-toggle:active{transform:scale(.97)}
-.season-toggle .season-dot{width:7px;height:7px;border-radius:50%;background:var(--season-accent,#2563eb)}
-.season-toggle[data-season="off"] .season-dot{background:#94a3b8}
-
 @media(max-width:980px){
   .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .erp-pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -512,12 +494,11 @@ body.gallery-open{overflow:hidden}
   .service-card.featured-erp{padding:26px 20px}
   .back-to-top{right:16px;bottom:16px;width:40px;height:40px}
   .back-to-top svg.ring{width:40px;height:40px}
-  .season-toggle{left:14px;bottom:16px;padding:6px 10px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){
   .hero h1 em::after,.dash-content.is-switching{animation:none!important;transform:none}
   .effect-pending{opacity:1;translate:none;transition:none}
   .visual .dash{transform:none!important;transition:none}
-  .click-ripple,.seasonal-canvas{display:none}
+  .click-ripple{display:none}
   .gallery-dialog[open],.gallery-dialog.is-closing{animation:none}
 }
