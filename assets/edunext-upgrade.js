@@ -43,11 +43,11 @@
       alt: 'Admin Command Center dashboard'
     },
     {
-      tag: 'STUDENT EXPERIENCE',
-      title: 'Engaging daily home, attendance & homework view',
-      desc: 'Students and parents open to their daily thought, live attendance percentage, house status, active homework tasks, and monthly analytics.',
+      tag: 'ANDROID APP (APK) & PWA',
+      title: 'Native Android app synced live with the Web ERP',
+      desc: 'Use the exact same Admin, Teacher, or Student login on both the Android APK and web portal — with daily thought, attendance ring, house status, homework tasks, and offline sync.',
       img: '/altitude-campus/altitude-campus-erp/02_student_home_top.png',
-      alt: 'Student Home Dashboard with attendance ring'
+      alt: 'Student Home Dashboard on Altitude Campus ERP & Android App'
     },
     {
       tag: '4-HOUSES & THEMES',
