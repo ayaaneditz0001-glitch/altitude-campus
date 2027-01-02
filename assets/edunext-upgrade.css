@@ -1,0 +1,542 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+  --en-blue: #247cff;
+  --en-blue-dark: #1565e0;
+  --en-navy: #13294b;
+  --en-ink: #1e293b;
+  --en-muted: #5b6b82;
+  --en-ice: #e8f2ff;
+  --en-pale: #f1f7ff;
+  --en-line: #e2ebf6;
+  --en-footer: #f2f2f2;
+  --en-radius: 14px;
+  --en-shadow: 0 8px 24px rgba(19, 41, 75, 0.08);
+  --en-shadow-hover: 0 18px 40px rgba(36, 124, 255, 0.16);
+  --en-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Base typography & light enterprise surface */
+body {
+  background: #ffffff !important;
+  color: var(--en-ink) !important;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif !important;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4, .site-brand, .footer-brand {
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif !important;
+  color: var(--en-navy);
+}
+.ice-backdrop { display: none !important; }
+
+/* Top Utility Bar + Sticky Header (Edunext style) */
+.site-header {
+  background: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid #eaf0f8 !important;
+  box-shadow: 0 4px 20px rgba(19, 41, 75, 0.06) !important;
+}
+.utility {
+  background: #f8fbff !important;
+  border-bottom: 1px solid #e6eef9 !important;
+  color: #485b75 !important;
+  font-size: 12px !important;
+}
+.utility a {
+  background: #deebff;
+  color: var(--en-blue) !important;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 700 !important;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.utility a:hover {
+  background: var(--en-blue);
+  color: #ffffff !important;
+}
+.desktop-nav a, .nav-dropdown summary {
+  color: #2c3e55 !important;
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+}
+.desktop-nav a:hover, .desktop-nav a[aria-current], .nav-dropdown summary:hover {
+  color: var(--en-blue) !important;
+}
+.header-action {
+  background: #ffffff !important;
+  color: var(--en-blue) !important;
+  border: 1.5px solid #d4e4ff !important;
+  border-radius: 999px !important;
+  padding: 10px 20px !important;
+  box-shadow: 0 4px 14px rgba(36, 124, 255, 0.14) !important;
+}
+.header-action:hover {
+  background: var(--en-blue) !important;
+  border-color: var(--en-blue) !important;
+  color: #ffffff !important;
+}
+
+/* Primary & Secondary Pill Buttons */
+.button {
+  border-radius: 999px !important;
+  padding: 13px 28px !important;
+  font-weight: 700 !important;
+  font-size: 14.5px !important;
+  transition: transform 0.25s var(--en-ease), box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease !important;
+}
+.button.primary {
+  background: linear-gradient(135deg, #247cff 0%, #1565e0 100%) !important;
+  border: 1px solid #247cff !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 22px rgba(36, 124, 255, 0.28) !important;
+}
+.button.primary:hover {
+  background: linear-gradient(135deg, #1a6ff2 0%, #0f56c7 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(36, 124, 255, 0.36) !important;
+}
+.button.secondary {
+  background: #ffffff !important;
+  border: 1.5px solid #cfe0f9 !important;
+  color: var(--en-navy) !important;
+  box-shadow: 0 4px 12px rgba(19, 41, 75, 0.06) !important;
+}
+.button.secondary:hover {
+  border-color: var(--en-blue) !important;
+  color: var(--en-blue) !important;
+  background: #f4f8ff !important;
+}
+
+/* Hero Banner (bright Edunext blue gradient wash) */
+.hero {
+  background:
+    radial-gradient(ellipse 60% 70% at 88% 20%, rgba(36, 124, 255, 0.14), transparent 65%),
+    linear-gradient(180deg, #f0f6ff 0%, #ffffff 100%) !important;
+  border-bottom: 1px solid #e6eef9 !important;
+  padding-bottom: 42px;
+}
+.kicker {
+  background: #deebff !important;
+  border: 1px solid #c6deff !important;
+  color: var(--en-blue) !important;
+  font-weight: 800 !important;
+  font-size: 11px !important;
+  letter-spacing: 0.1em !important;
+}
+.kicker span { background: var(--en-blue) !important; }
+.hero h1 {
+  color: var(--en-navy) !important;
+  font-size: clamp(38px, 4.7vw, 62px) !important;
+  line-height: 1.08 !important;
+}
+.hero h1 em {
+  background: linear-gradient(120deg, #247cff, #0094ff) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+.hero .visual .dash {
+  border: 1px solid #cfe0f7 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 24px 60px rgba(19, 41, 75, 0.16) !important;
+}
+.dash-sidebar { background: var(--en-navy) !important; }
+.dash-sidebar .selected { background: var(--en-blue) !important; }
+.float-card {
+  border: 1px solid #d4e4ff !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 28px rgba(36, 124, 255, 0.18) !important;
+}
+
+/* Overlapping Quick Demo Form Strip */
+.en-demo-strip {
+  position: relative;
+  z-index: 4;
+  margin-top: -36px;
+  padding-bottom: 12px;
+}
+.en-demo-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.98) 0%, #f5f9ff 100%);
+  border: 1px solid #d6e6ff;
+  border-radius: 16px;
+  padding: 26px 32px;
+  box-shadow: 0 18px 46px rgba(19, 41, 75, 0.12);
+}
+.en-demo-card h2 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  color: var(--en-navy);
+  text-align: center;
+}
+.en-demo-card .en-demo-sub {
+  margin: 0 0 18px;
+  text-align: center;
+  color: var(--en-muted);
+  font-size: 14px;
+}
+.en-demo-form {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+  gap: 12px;
+  align-items: center;
+}
+.en-demo-form input {
+  height: 46px;
+  border: 1px solid #d5e2f3;
+  border-radius: 9px;
+  padding: 0 14px;
+  background: #ffffff;
+  font-size: 14px;
+  color: var(--en-navy);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.en-demo-form input:focus {
+  outline: none;
+  border-color: var(--en-blue);
+  box-shadow: 0 0 0 4px rgba(36, 124, 255, 0.14);
+}
+.en-demo-form button {
+  height: 46px;
+  white-space: nowrap;
+}
+
+/* Quick KPI Strip */
+.quick-strip {
+  background: #ffffff !important;
+  border-bottom: 1px solid #eaf0f8 !important;
+}
+.quick-grid > div {
+  font-weight: 700 !important;
+  color: var(--en-navy) !important;
+}
+
+/* Upgraded Crisp Tiles (Services, Modules, Roles, Plans) */
+.service-card, .module-card, .role-card, .module, .role-band .role, .plan-card {
+  background: #ffffff !important;
+  border: 1.5px solid #e6eef9 !important;
+  border-radius: 16px !important;
+  box-shadow: var(--en-shadow) !important;
+  padding: 28px !important;
+  transition: transform 0.28s var(--en-ease), border-color 0.28s ease, box-shadow 0.28s ease !important;
+}
+.service-card:hover, .module-card:hover, .role-card:hover, .module:hover, .role-band .role:hover, .plan-card:hover {
+  transform: translateY(-6px) !important;
+  border-color: var(--en-blue) !important;
+  box-shadow: var(--en-shadow-hover) !important;
+}
+.service-icon, .module-icon {
+  width: 54px !important;
+  height: 54px !important;
+  border-radius: 50% !important;
+  background: #e8f2ff !important;
+  color: var(--en-blue) !important;
+  border: 0 !important;
+  display: grid !important;
+  place-items: center !important;
+  box-shadow: 0 6px 14px rgba(36, 124, 255, 0.12);
+}
+.service-icon.admin { background: #f2edff !important; color: #6d28d9 !important; }
+.service-icon.wa { background: #e3f9ee !important; color: #059669 !important; }
+.module-icon.tone-1 { background: #e3f9ee !important; color: #059669 !important; }
+.module-icon.tone-2 { background: #fff3e0 !important; color: #d97706 !important; }
+
+/* Flagship ERP Card (rich Edunext navy-blue gradient tile) */
+.service-card.featured-erp {
+  background: linear-gradient(130deg, #13294b 0%, #17418a 58%, #247cff 100%) !important;
+  border: 0 !important;
+  color: #ffffff !important;
+  box-shadow: 0 22px 50px rgba(19, 41, 75, 0.25) !important;
+  padding: 38px !important;
+}
+.service-card.featured-erp h3 { color: #ffffff !important; }
+.service-card.featured-erp p { color: #e2eeff !important; }
+.erp-badge {
+  background: rgba(255, 255, 255, 0.18) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  color: #ffffff !important;
+}
+.erp-pillar {
+  background: rgba(255, 255, 255, 0.11) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(8px);
+}
+.erp-pillar:hover { background: rgba(255, 255, 255, 0.18) !important; border-color: #ffffff !important; }
+.erp-pillar strong { color: #ffffff !important; }
+.erp-pillar small { color: #dbeafe !important; }
+.erp-tags span {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  color: #ffffff !important;
+}
+.service-card.featured-erp .button.primary {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: var(--en-blue) !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18) !important;
+}
+.service-card.featured-erp .button.secondary {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+  color: #ffffff !important;
+}
+
+/* Why Altitude Campus 7-Pillar Interactive Section (Edunext signature) */
+.why-section {
+  background: var(--en-ice);
+  border-block: 1px solid #d7e6fb;
+  padding: 72px 0;
+}
+.why-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #d6e6ff;
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 10px 28px rgba(19, 41, 75, 0.08);
+  margin: 0 auto 30px;
+  scrollbar-width: none;
+}
+.why-tabs::-webkit-scrollbar { display: none; }
+.why-tab {
+  flex: 1 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 10px;
+  border: 0;
+  background: transparent;
+  color: #485b75;
+  font: 700 13.5px/1 'Inter', sans-serif;
+  cursor: pointer;
+  transition: background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
+  white-space: nowrap;
+}
+.why-tab:hover { background: #f1f7ff; color: var(--en-blue); }
+.why-tab[aria-selected="true"] {
+  background: var(--en-blue);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(36, 124, 255, 0.3);
+}
+.why-panel {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 32px;
+  align-items: center;
+}
+.why-copy-card {
+  background: #ffffff;
+  border: 1px solid #d6e6ff;
+  border-radius: 18px;
+  padding: 36px;
+  box-shadow: 0 14px 36px rgba(19, 41, 75, 0.09);
+  transition: opacity 0.25s ease, transform 0.25s var(--en-ease);
+}
+.why-copy-card.is-swapping { opacity: 0.35; transform: translateY(6px); }
+.why-copy-card .why-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--en-blue);
+  background: #e8f2ff;
+  padding: 5px 11px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.why-copy-card h3 {
+  font-size: 26px;
+  margin: 0 0 12px;
+  color: var(--en-navy);
+}
+.why-copy-card p {
+  color: var(--en-muted);
+  font-size: 15.5px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+.why-visual {
+  background: #ffffff;
+  border: 1px solid #d6e6ff;
+  border-radius: 18px;
+  padding: 12px;
+  box-shadow: 0 18px 42px rgba(19, 41, 75, 0.12);
+}
+.why-visual img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 11px;
+  background: #f1f7ff;
+  transition: opacity 0.25s ease;
+}
+
+/* Role Section (soft pale blue Edunext band) */
+.role-section {
+  background: var(--en-pale) !important;
+  border-block: 1px solid #e1ecfb !important;
+}
+
+/* Plans Highlight */
+.plan-card.popular {
+  background: linear-gradient(155deg, #13294b 0%, #1a4ea0 100%) !important;
+  border-color: var(--en-blue) !important;
+}
+.plan-card.popular .button.primary {
+  background: #ffffff !important;
+  color: var(--en-blue) !important;
+  border-color: #ffffff !important;
+}
+
+/* Gallery Screenshot Tiles (crisp uniform aspect & numbered caption pill) */
+.gallery {
+  gap: 28px !important;
+}
+.shot {
+  background: #ffffff !important;
+  border: 1.5px solid #e2ebf6 !important;
+  border-radius: 16px !important;
+  box-shadow: var(--en-shadow) !important;
+  overflow: hidden !important;
+  transition: transform 0.28s var(--en-ease), border-color 0.28s ease, box-shadow 0.28s ease !important;
+}
+.shot:hover {
+  transform: translateY(-6px) !important;
+  border-color: var(--en-blue) !important;
+  box-shadow: var(--en-shadow-hover) !important;
+}
+.shot a {
+  background: #f1f6fd !important;
+  padding: 10px !important;
+  border-bottom: 1px solid #e6eef9 !important;
+}
+.shot a img {
+  border-radius: 9px !important;
+  aspect-ratio: 16 / 10 !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  background: #0f172a;
+}
+.shot figcaption {
+  padding: 15px 18px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+.shot figcaption span {
+  background: #e8f2ff;
+  color: var(--en-blue) !important;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+}
+.shot figcaption strong {
+  color: var(--en-navy) !important;
+  font-size: 15px !important;
+}
+
+/* Pre-Footer Brand Blue CTA Strip (Edunext signature) */
+.en-cta-strip {
+  background: linear-gradient(120deg, #1b6ff5 0%, #247cff 60%, #0d5fd9 100%);
+  color: #ffffff;
+  padding: 36px 0;
+}
+.en-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.en-cta-inner h2 {
+  color: #ffffff !important;
+  font-size: clamp(22px, 2.5vw, 30px);
+  margin: 0 0 4px;
+}
+.en-cta-inner p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+}
+.en-cta-btn {
+  background: #ffffff;
+  color: var(--en-blue);
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 13px 28px;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+  transition: transform 0.22s var(--en-ease), box-shadow 0.22s ease;
+  white-space: nowrap;
+}
+.en-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.24);
+}
+
+/* Clean Light Footer (Edunext #f2f2f2 style) */
+.site-footer {
+  background: var(--en-footer) !important;
+  color: #555555 !important;
+  border-top: 1px solid #d9dee6 !important;
+  padding: 48px 0 22px !important;
+}
+.footer-brand { color: var(--en-navy) !important; }
+.footer-grid h3 { color: var(--en-navy) !important; }
+.footer-grid a { color: #555555 !important; }
+.footer-grid a:hover { color: var(--en-blue) !important; }
+.footer-bottom {
+  border-top: 1px solid #c9cfd8 !important;
+  color: #666666 !important;
+}
+
+/* Floating Right-Edge Vertical BOOK A DEMO Tab (Edunext signature) */
+.demo-edge-tab {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 80;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  rotate: 180deg;
+  background: var(--en-blue);
+  color: #ffffff;
+  border-left: 4px solid var(--en-navy);
+  padding: 15px 9px;
+  font: 800 11.5px/1 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0.12em;
+  border-radius: 0 8px 8px 0;
+  box-shadow: -4px 6px 20px rgba(19, 41, 75, 0.22);
+  transition: background 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+.demo-edge-tab:hover {
+  background: var(--en-navy);
+  border-left-color: var(--en-blue);
+  padding-left: 13px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .en-demo-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .en-demo-form button { grid-column: 1 / -1; width: 100%; }
+  .why-panel { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .en-demo-strip { margin-top: 16px; }
+  .en-demo-card { padding: 20px 16px; }
+  .en-demo-form { grid-template-columns: minmax(0, 1fr); }
+  .why-tabs { justify-content: flex-start; }
+  .why-copy-card { padding: 24px 20px; }
+  .service-card.featured-erp { padding: 24px 20px !important; }
+  .demo-edge-tab { padding: 11px 6px; font-size: 10px; }
+}

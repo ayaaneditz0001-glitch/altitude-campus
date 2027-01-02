@@ -1,0 +1,19 @@
+{
+  "hosting": {
+    "site": "altitude-campus-web",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "netlify.toml"
+    ],
+    "redirects": [
+      {
+        "source": "/altitude-campus/:path*",
+        "destination": "/:path*",
+        "type": 301
+      }
+    ]
+  }
+}
