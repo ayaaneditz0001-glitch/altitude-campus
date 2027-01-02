@@ -66,7 +66,7 @@
     {
       tag: 'PAPERLESS ACADEMICS',
       title: 'Date sheets, syllabus, timetable & PDF center',
-      desc: 'Digitize exam date sheets, syllabus outlines, 8-period timetables, fee accounts, leave approvals, and 14 PDF document templates.',
+      desc: 'Digitize exam date sheets, syllabus outlines, class-wise uploaded timetable PDFs, fee accounts, leave approvals, and 14 PDF document templates.',
       img: '/altitude-campus/altitude-campus-erp/09_datesheet_and_syllabus.png',
       alt: 'Date Sheet and Syllabus preview'
     }
