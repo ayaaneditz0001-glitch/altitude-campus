@@ -100,7 +100,7 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 .browser-bar i:nth-child(2) { background: #f59e0b; }
 .browser-bar i:nth-child(3) { background: #10b981; }
 .browser-url { margin-left: 10px; font-size: 11px; color: #cbd5e1; font-weight: 500; background: #0c1328; padding: 3px 12px; border-radius: 99px; }
-.browser-frame img { width: 100%; height: 370px; object-fit: contain !important; display: block; background: #0f1332; }
+.browser-frame img { width: 100%; height: 370px; object-fit: cover !important; object-position: top left; display: block; background: #0f1332; }
 
 .hero-chip {
   position: absolute; display: flex; align-items: center; gap: 10px;
@@ -194,7 +194,7 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 .why-copy-card h3 { font-size: 24px; margin: 0 0 10px; }
 .why-copy-card p { font-size: 15px; color: var(--ac-muted); line-height: 1.7; margin: 0 0 20px; }
 .why-visual { background: #0c1328; border: 1px solid var(--ac-line); border-radius: 18px; padding: 12px; box-shadow: var(--ac-shadow-md); display: flex; align-items: center; justify-content: center; }
-.why-visual img { width: 100%; height: 320px; object-fit: contain !important; border-radius: 10px; background: #0c1328; }
+.why-visual img { width: 100%; height: 320px; object-fit: cover !important; object-position: top left; border-radius: 10px; background: #0c1328; }
 
 /* ── Compact Platform Modules ── */
 .compact-modules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }

@@ -1,5 +1,5 @@
 (() => {
-  /* Quick demo form (no overlapping edge tab!) */
+  /* Quick demo form */
   const quickForm = document.getElementById('en-quick-demo');
   if (quickForm) {
     quickForm.addEventListener('submit', e => {
@@ -13,7 +13,7 @@
     });
   }
 
-  /* Interactive 7-pillar Why Altitude Campus switcher */
+  /* Interactive 7-pillar Why Altitude Campus switcher (all NEW SVG-icon screenshots!) */
   const tabs = [...document.querySelectorAll('.why-tab')];
   const card = document.querySelector('.why-copy-card');
   const tag = document.querySelector('.why-tag');
@@ -23,52 +23,52 @@
   const data = [
     {
       tag: 'MODERN INTERFACE',
-      title: 'Clean, zero-clutter UI across desktop & mobile',
-      desc: 'Designed with high-contrast Plus Jakarta Sans & Inter typography, collapsible sidebar navigation, and uniform responsive tiles so every role finds what they need in seconds.',
-      img: '/altitude-campus/altitude-campus-erp/screen-03.webp',
-      alt: 'Altitude Campus Admin Command Center preview'
+      title: 'Clean SVG-icon UI across desktop & mobile',
+      desc: 'Crisp categorized module directory, debounced search, high-contrast typography, and zero clutter so every user finds tools in seconds.',
+      img: '/altitude-campus/altitude-campus-erp/04_menu_hub.png',
+      alt: 'All Modules and Menu Hub with crisp SVG icons'
     },
     {
       tag: 'ROLE-BASED SECURITY',
       title: 'Dedicated portals for Admin, Teachers & Students',
-      desc: 'Unified login with separate role workflows, account password management, quick demo testing accounts, and controlled access to campus records.',
-      img: '/altitude-campus/altitude-campus-erp/screen-04.webp',
-      alt: 'Student accounts and directory preview'
+      desc: 'Unified login with separate role workflows, account password management, quick demo testing accounts, and synced web & APK test access.',
+      img: '/altitude-campus/altitude-campus-erp/01_login_screen.png',
+      alt: 'Altitude Campus unified login screen'
     },
     {
       tag: 'CLOUD + OFFLINE SYNC',
-      title: 'Works smoothly online and keeps queuing offline',
-      desc: 'Real Cloud Run API synchronization paired with automatic offline mutation queueing, cross-tab BroadcastChannel updates, and installable PWA Service Worker caching.',
-      img: '/altitude-campus/altitude-campus-erp/screen-15.webp',
-      alt: 'Student workspace synced preview'
+      title: 'Command Center with real-time cloud synchronization',
+      desc: 'Manage students, faculty, circulars, annual tuition, and class-targeted broadcasts with automatic offline queueing and cross-tab sync.',
+      img: '/altitude-campus/altitude-campus-erp/14_admin_command_center.png',
+      alt: 'Admin Command Center dashboard'
     },
     {
-      tag: 'MOBILE-READY PWA',
-      title: 'Built like a native app for phones and tablets',
-      desc: 'Slide-over navigation drawer, sticky bottom navigation bar, safe-area layout spacing, and fast touch-friendly attendance and homework workflows.',
-      img: '/altitude-campus/altitude-campus-erp/screen-06.webp',
-      alt: 'Master timetable schedule preview'
+      tag: 'STUDENT EXPERIENCE',
+      title: 'Engaging daily home, attendance & homework view',
+      desc: 'Students and parents open to their daily thought, live attendance percentage, house status, active homework tasks, and monthly analytics.',
+      img: '/altitude-campus/altitude-campus-erp/02_student_home_top.png',
+      alt: 'Student Home Dashboard with attendance ring'
     },
     {
-      tag: '8-THEME ENGINE',
-      title: '4 Light & 4 Dark themes with instant persistence',
-      desc: 'Switch effortlessly between Classic Slate, Emerald Oxford, Amber Cambridge, Crimson Heritage, Midnight Indigo, AMOLED Obsidian, Cyber Emerald, and Ruby Sunset.',
-      img: '/altitude-campus/altitude-campus-erp/screen-15.webp',
-      alt: 'Student dashboard preview'
+      tag: '4-HOUSES & THEMES',
+      title: 'Championship 4-Houses Hub & 8 Light/Dark themes',
+      desc: 'Color-coded Sun, Venus, Earth & Moon houses with live leaderboard points plus 8 customizable Light & Dark themes across the app.',
+      img: '/altitude-campus/altitude-campus-erp/18_houses_hub.png',
+      alt: 'Altitude Campus 4-Houses Hub leaderboard'
     },
     {
-      tag: 'SMART COMMUNICATION',
-      title: 'Attendance alerts, circulars & WhatsApp broadcasts',
-      desc: 'Send class-targeted notices, daily homework reminders, live attendance pie updates, and fee reminders alongside instant in-app toast alerts.',
-      img: '/altitude-campus/altitude-campus-erp/screen-05.webp',
-      alt: 'Attendance pie analytics preview'
+      tag: 'SMART ALERTS',
+      title: 'Instant circulars, alerts & WhatsApp broadcasts',
+      desc: 'Keep every class informed with targeted broadcast circulars, daily homework reminders, attendance alerts, and fee notifications.',
+      img: '/altitude-campus/altitude-campus-erp/10_circulars_and_alerts.png',
+      alt: 'Circulars and Alerts screen'
     },
     {
-      tag: 'PAPERLESS OPERATIONS',
-      title: '14 PDF templates, fees, HR payroll & GPS fleet',
-      desc: 'Digitize report cards, grade ledgers, fee structures, library inventory, digital study archives, staff payroll, and transport records in one connected workspace.',
-      img: '/altitude-campus/altitude-campus-erp/screen-13.webp',
-      alt: 'PDF document center preview'
+      tag: 'PAPERLESS ACADEMICS',
+      title: 'Date sheets, syllabus, timetable & PDF center',
+      desc: 'Digitize exam date sheets, syllabus outlines, 8-period timetables, fee accounts, leave approvals, and 14 PDF document templates.',
+      img: '/altitude-campus/altitude-campus-erp/09_datesheet_and_syllabus.png',
+      alt: 'Date Sheet and Syllabus preview'
     }
   ];
 
