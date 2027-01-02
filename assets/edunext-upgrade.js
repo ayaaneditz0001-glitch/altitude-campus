@@ -1,14 +1,5 @@
 (() => {
-  /* Floating right-edge BOOK A DEMO tab (Edunext style) */
-  if (!document.querySelector('.demo-edge-tab')) {
-    const tab = document.createElement('a');
-    tab.className = 'demo-edge-tab';
-    tab.href = '/altitude-campus/#enquiry';
-    tab.textContent = 'BOOK A DEMO';
-    document.body.append(tab);
-  }
-
-  /* Overlapping quick demo form */
+  /* Quick demo form (no overlapping edge tab!) */
   const quickForm = document.getElementById('en-quick-demo');
   if (quickForm) {
     quickForm.addEventListener('submit', e => {
@@ -55,8 +46,8 @@
       tag: 'MOBILE-READY PWA',
       title: 'Built like a native app for phones and tablets',
       desc: 'Slide-over navigation drawer, sticky bottom navigation bar, safe-area layout spacing, and fast touch-friendly attendance and homework workflows.',
-      img: '/altitude-campus/altitude-campus-erp/screen-14.webp',
-      alt: 'Teacher workspace preview'
+      img: '/altitude-campus/altitude-campus-erp/screen-06.webp',
+      alt: 'Master timetable schedule preview'
     },
     {
       tag: '8-THEME ENGINE',
@@ -67,8 +58,8 @@
     },
     {
       tag: 'SMART COMMUNICATION',
-      title: 'WhatsApp alerts & class-targeted broadcasts',
-      desc: 'Send circulars, daily homework reminders, attendance updates, and fee notices directly to selected classes alongside instant in-app toast alerts.',
+      title: 'Attendance alerts, circulars & WhatsApp broadcasts',
+      desc: 'Send class-targeted notices, daily homework reminders, live attendance pie updates, and fee reminders alongside instant in-app toast alerts.',
       img: '/altitude-campus/altitude-campus-erp/screen-05.webp',
       alt: 'Attendance pie analytics preview'
     },
