@@ -25,8 +25,8 @@
       tag: 'MODERN INTERFACE',
       title: 'Clean, zero-clutter UI across desktop & mobile',
       desc: 'Designed with high-contrast Plus Jakarta Sans & Inter typography, collapsible sidebar navigation, and uniform responsive tiles so every role finds what they need in seconds.',
-      img: '/altitude-campus/altitude-campus-erp/screen-01-new.png',
-      alt: 'New Altitude Campus unified login screen preview'
+      img: '/altitude-campus/altitude-campus-erp/screen-03.webp',
+      alt: 'Altitude Campus Admin Command Center preview'
     },
     {
       tag: 'ROLE-BASED SECURITY',
@@ -39,8 +39,8 @@
       tag: 'CLOUD + OFFLINE SYNC',
       title: 'Works smoothly online and keeps queuing offline',
       desc: 'Real Cloud Run API synchronization paired with automatic offline mutation queueing, cross-tab BroadcastChannel updates, and installable PWA Service Worker caching.',
-      img: '/altitude-campus/altitude-campus-erp/screen-02.webp',
-      alt: 'Admin command dashboard preview'
+      img: '/altitude-campus/altitude-campus-erp/screen-15.webp',
+      alt: 'Student workspace synced preview'
     },
     {
       tag: 'MOBILE-READY PWA',
