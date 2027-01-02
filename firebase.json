@@ -10,9 +10,19 @@
     ],
     "redirects": [
       {
+        "source": "/altitude-campus",
+        "destination": "/",
+        "type": 302
+      },
+      {
+        "source": "/altitude-campus/",
+        "destination": "/",
+        "type": 302
+      },
+      {
         "source": "/altitude-campus/:path*",
         "destination": "/:path*",
-        "type": 301
+        "type": 302
       }
     ]
   }
