@@ -100,7 +100,7 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 .browser-bar i:nth-child(2) { background: #f59e0b; }
 .browser-bar i:nth-child(3) { background: #10b981; }
 .browser-url { margin-left: 10px; font-size: 11px; color: #cbd5e1; font-weight: 500; background: #0c1328; padding: 3px 12px; border-radius: 99px; }
-.browser-frame img { width: 100%; height: 370px; object-fit: cover !important; object-position: top left; display: block; background: #0f1332; }
+.browser-frame img { width: 100%; height: auto !important; aspect-ratio: 16 / 10; object-fit: cover !important; object-position: top center; display: block; background: #0f1332; }
 
 .hero-chip {
   position: absolute; display: flex; align-items: center; gap: 10px;
@@ -142,7 +142,7 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 
 .mini-phone { width: 150px; height: 142px; margin: 0 auto; background: #fff; border: 5px solid var(--ac-navy); border-bottom: 0; border-radius: 18px 18px 0 0; padding: 10px 8px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 10px 20px rgba(18,40,76,.12); }
 .mini-phone-bar { height: 6px; width: 40%; background: #cbd5e1; border-radius: 99px; margin: 0 auto 2px; }
-.mini-phone-pill { background: #edf1f8; color: var(--ac-navy); font-size: 9.5px; font-weight: 700; padding: 5px 7px; border-radius: 6px; display: flex; justify-content: space-between; }
+.mini-phone-pill { background: #edf1f8; color: var(--ac-navy); font-size: 10.5px; font-weight: 700; padding: 5px 8px; border-radius: 6px; display: flex; justify-content: space-between; }
 .mini-phone-pill.alt { background: var(--ac-teal-soft); color: var(--ac-teal); }
 .mini-phone-nav { margin-top: auto; display: flex; justify-content: space-around; border-top: 1px solid #e2e8f0; padding-top: 5px; }
 .mini-phone-nav i { width: 14px; height: 4px; border-radius: 99px; background: #cbd5e1; }
@@ -154,7 +154,7 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 
 .wa-bubble { background: #fff; border-radius: 10px 10px 10px 2px; padding: 8px 11px; font-size: 11.5px; color: #1c2430; box-shadow: 0 2px 6px rgba(15,118,110,.1); max-width: 92%; line-height: 1.4; }
 .wa-bubble.out { background: #ccebe4; align-self: flex-end; border-radius: 10px 10px 2px 10px; font-weight: 600; color: #0f4f4a; }
-.wa-bubble small { display: block; text-align: right; font-size: 9.5px; color: var(--ac-teal); margin-top: 2px; }
+.wa-bubble small { display: block; text-align: right; font-size: 10.5px; color: var(--ac-teal); margin-top: 2px; }
 
 .bento-card h3 { margin: 2px 0 0; font-size: 20px; }
 .bento-card p { margin: 0; font-size: 14px; color: var(--ac-muted); line-height: 1.6; flex: 1; }
@@ -168,7 +168,7 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 .erp-mini strong { display: block; color: #fff; font-size: 14px; margin-bottom: 4px; }
 .erp-mini small { color: #cbd5e1; font-size: 12.5px; line-height: 1.5; display: block; }
 .erp-screen-card { background: #0b1325; border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 10px; box-shadow: 0 24px 60px rgba(0,0,0,.42); }
-.erp-screen-card img { width: 100%; height: 340px; object-fit: cover; object-position: top left; border-radius: 10px; background: #0f172a; display: block; }
+.erp-screen-card img { width: 100%; height: auto !important; aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; border-radius: 10px; background: #0f172a; display: block; }
 
 /* ── Why Altitude Campus: 7-Icon Interactive Bar ── */
 .why-section { background: var(--ac-paper) !important; border-block: 1px solid var(--ac-line) !important; padding: 74px 0 !important; }
@@ -194,7 +194,7 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 .why-copy-card h3 { font-size: 24px; margin: 0 0 10px; }
 .why-copy-card p { font-size: 15px; color: var(--ac-muted); line-height: 1.7; margin: 0 0 20px; }
 .why-visual { background: #0c1328; border: 1px solid var(--ac-line); border-radius: 18px; padding: 12px; box-shadow: var(--ac-shadow-md); display: flex; align-items: center; justify-content: center; }
-.why-visual img { width: 100%; height: 320px; object-fit: cover !important; object-position: top left; border-radius: 10px; background: #0c1328; }
+.why-visual img { width: 100%; height: auto !important; aspect-ratio: 16 / 10; object-fit: cover !important; object-position: top center; border-radius: 10px; background: #0c1328; }
 
 /* ── Compact Platform Modules ── */
 .compact-modules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
@@ -279,6 +279,16 @@ h1, h2, h3, h4, .site-brand, .footer-brand { font-family: 'Plus Jakarta Sans', '
 .shot a img { object-fit: contain !important; aspect-ratio: 16/10 !important; background: #0c1328 !important; }
 .back-to-top { right: 20px !important; bottom: 20px !important; z-index: 60 !important; color: var(--ac-navy) !important; }
 .back-to-top circle.fill { stroke: var(--ac-accent) !important; }
+
+/* Consistent focus rings & subpage card accents */
+:focus-visible { outline: 3px solid rgba(228, 87, 46, 0.55) !important; outline-offset: 3px; }
+.module .n { background: var(--ac-accent-soft) !important; color: var(--ac-accent-dark) !important; }
+.text-link, .card-link { color: var(--ac-accent-dark) !important; }
+.text-link:hover, .card-link:hover { color: var(--ac-navy) !important; }
+.eyebrow, .page-index { color: var(--ac-accent-dark) !important; }
+.about-band { background: linear-gradient(135deg, #0b1830 0%, #12284c 100%) !important; }
+.mobile-nav[open] summary { background: var(--ac-accent-soft) !important; color: var(--ac-navy) !important; }
+.dropdown-panel a:hover { background: var(--ac-paper) !important; }
 
 /* ── Responsive ── */
 @media (max-width: 1024px) {
